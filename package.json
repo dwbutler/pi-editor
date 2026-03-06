@@ -1,0 +1,21 @@
+{
+  "name": "pi-editor",
+  "version": "0.1.0",
+  "description": "Pi extension to open files in your preferred editor ($VISUAL / $EDITOR)",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "author": "David Butler",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dwbutler/pi-editor"
+  },
+  "files": [
+    "extensions"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/editor.ts"]
+  }
+}
